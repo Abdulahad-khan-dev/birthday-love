@@ -1,0 +1,1150 @@
+/* =========================================================
+   REASONS PAGE
+========================================================= */
+
+.reasons-page {
+  position: relative;
+
+  width: 100%;
+  min-height: 100svh;
+
+  padding:
+    30px
+    6%
+    75px;
+
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 25%,
+      rgba(145, 52, 94, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 10% 75%,
+      rgba(216, 76, 133, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #180914 0%,
+      #0c060d 55%,
+      #070509 100%
+    );
+
+  color: white;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   GLOWS
+========================================================= */
+
+.reasons-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(110px);
+}
+
+.reasons-glow-one {
+  width: 360px;
+  height: 360px;
+
+  top: 8%;
+  left: -180px;
+
+  background:
+    rgba(226, 79, 139, 0.11);
+}
+
+.reasons-glow-two {
+  width: 330px;
+  height: 330px;
+
+  right: -170px;
+  top: 45%;
+
+  background:
+    rgba(145, 75, 190, 0.1);
+}
+
+.reasons-glow-three {
+  width: 280px;
+  height: 280px;
+
+  left: 40%;
+  bottom: -160px;
+
+  background:
+    rgba(228, 83, 140, 0.08);
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+.reasons-floating {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 1;
+}
+
+.reasons-heart {
+  position: absolute;
+
+  color:
+    rgba(232, 110, 157, 0.3);
+
+  font-size: 13px;
+
+  text-shadow:
+    0 0 20px
+    rgba(237, 105, 157, 0.4);
+}
+
+.reasons-heart-1 {
+  left: 5%;
+  top: 16%;
+}
+
+.reasons-heart-2 {
+  left: 13%;
+  top: 40%;
+}
+
+.reasons-heart-3 {
+  left: 20%;
+  top: 75%;
+}
+
+.reasons-heart-4 {
+  left: 28%;
+  top: 20%;
+}
+
+.reasons-heart-5 {
+  left: 37%;
+  top: 55%;
+}
+
+.reasons-heart-6 {
+  left: 46%;
+  top: 12%;
+}
+
+.reasons-heart-7 {
+  left: 55%;
+  top: 82%;
+}
+
+.reasons-heart-8 {
+  left: 63%;
+  top: 28%;
+}
+
+.reasons-heart-9 {
+  left: 71%;
+  top: 68%;
+}
+
+.reasons-heart-10 {
+  left: 79%;
+  top: 18%;
+}
+
+.reasons-heart-11 {
+  left: 86%;
+  top: 48%;
+}
+
+.reasons-heart-12 {
+  left: 94%;
+  top: 76%;
+}
+
+.reasons-heart-13 {
+  left: 8%;
+  top: 91%;
+}
+
+.reasons-heart-14 {
+  left: 34%;
+  top: 92%;
+}
+
+.reasons-heart-15 {
+  left: 68%;
+  top: 90%;
+}
+
+.reasons-heart-16 {
+  left: 92%;
+  top: 12%;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.reasons-header {
+  position: relative;
+
+  z-index: 10;
+
+  width: min(1200px, 100%);
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.reasons-back {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding:
+    10px
+    16px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.15);
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 255, 255, 0.03);
+
+  color: #dca1b9;
+
+  cursor: pointer;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+
+  transition: 0.3s ease;
+}
+
+.reasons-back:hover {
+  border-color:
+    rgba(239, 157, 189, 0.4);
+
+  background:
+    rgba(239, 157, 189, 0.06);
+}
+
+.reasons-header-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #dca1b9;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+
+  text-align: right;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.reasons-hero {
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  margin:
+    75px
+    auto
+    65px;
+}
+
+.reasons-eyebrow {
+  margin:
+    0
+    0
+    18px;
+
+  color: #d995b1;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+}
+
+.reasons-hero h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(58px, 7.5vw, 98px);
+
+  font-weight: 400;
+
+  line-height: 0.82;
+
+  letter-spacing: -5px;
+}
+
+.reasons-hero h1 span {
+  display: block;
+
+  margin-top: 18px;
+
+  color: #e6a0ba;
+
+  font-size: 0.55em;
+
+  font-style: italic;
+
+  letter-spacing: -2px;
+}
+
+.reasons-center-heart {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 27px;
+
+  color: #ed91b5;
+
+  animation:
+    reasonsHeartBeat 2s ease-in-out infinite;
+}
+
+@keyframes reasonsHeartBeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.reasons-subtitle {
+  margin:
+    24px
+    auto
+    0;
+
+  color:
+    rgba(255, 255, 255, 0.43);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+
+  font-style: italic;
+}
+
+
+/* =========================================================
+   GRID
+========================================================= */
+
+.reasons-grid {
+  position: relative;
+
+  z-index: 5;
+
+  width: min(1100px, 100%);
+
+  margin: auto;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, 1fr);
+
+  gap: 20px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.reason-card {
+  position: relative;
+
+  min-height: 300px;
+
+  padding:
+    30px
+    27px;
+
+  overflow: hidden;
+
+  border:
+    1px solid
+    rgba(255, 190, 215, 0.12);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.045),
+      rgba(255, 255, 255, 0.018)
+    );
+
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 20px 60px
+    rgba(0, 0, 0, 0.25);
+
+  box-sizing: border-box;
+
+  transition:
+    border-color 0.4s ease,
+    background 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.reason-card::before {
+  content: "";
+
+  position: absolute;
+
+  width: 130px;
+  height: 130px;
+
+  right: -70px;
+  top: -70px;
+
+  border-radius: 50%;
+
+  background:
+    rgba(225, 92, 146, 0.07);
+
+  filter: blur(15px);
+
+  transition:
+    transform 0.5s ease;
+}
+
+.reason-card:hover::before {
+  transform: scale(1.6);
+}
+
+.reason-card:hover {
+  border-color:
+    rgba(255, 177, 208, 0.3);
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.065),
+      rgba(255, 255, 255, 0.02)
+    );
+
+  box-shadow:
+    0 25px 70px
+    rgba(0, 0, 0, 0.35),
+
+    0 0 35px
+    rgba(224, 90, 145, 0.07);
+}
+
+
+/* =========================================================
+   CARD NUMBER
+========================================================= */
+
+.reason-number {
+  position: absolute;
+
+  top: 22px;
+  right: 24px;
+
+  color:
+    rgba(255, 255, 255, 0.2);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 12px;
+
+  letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   CARD ICON
+========================================================= */
+
+.reason-icon {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  margin-bottom: 27px;
+
+  border:
+    1px solid
+    rgba(237, 145, 179, 0.25);
+
+  border-radius: 50%;
+
+  color: #e994b4;
+
+  background:
+    rgba(231, 114, 158, 0.05);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 22px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.reason-card:hover .reason-icon {
+  background:
+    rgba(231, 114, 158, 0.1);
+
+  border-color:
+    rgba(237, 145, 179, 0.45);
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.reason-content {
+  position: relative;
+
+  z-index: 2;
+}
+
+.reason-content h2 {
+  margin: 0;
+
+  color: #e8a3ba;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 23px;
+
+  font-weight: 400;
+
+  font-style: italic;
+}
+
+.reason-line {
+  width: 35px;
+
+  height: 1px;
+
+  margin:
+    13px
+    0
+    16px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #d8789f,
+      transparent
+    );
+}
+
+.reason-content p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.46);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   CARD HEART
+========================================================= */
+
+.reason-card-heart {
+  position: absolute;
+
+  right: 25px;
+  bottom: 24px;
+
+  color:
+    rgba(219, 121, 159, 0.65);
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+
+.reason-card:hover .reason-card-heart {
+  transform: scale(1.2);
+
+  opacity: 1;
+}
+
+
+/* =========================================================
+   SPECIAL MESSAGE
+========================================================= */
+
+.reasons-message {
+  position: relative;
+
+  z-index: 5;
+
+  width: min(650px, 90%);
+
+  margin:
+    90px
+    auto
+    0;
+
+  padding:
+    55px
+    30px;
+
+  text-align: center;
+
+  border-top:
+    1px solid
+    rgba(237, 148, 181, 0.15);
+
+  border-bottom:
+    1px solid
+    rgba(237, 148, 181, 0.15);
+
+  box-sizing: border-box;
+}
+
+.message-stars {
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin-bottom: 20px;
+
+  color: #d985a7;
+}
+
+.reasons-message > p {
+  margin: 0;
+
+  color:
+    rgba(255, 255, 255, 0.36);
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+}
+
+.reasons-message h2 {
+  margin:
+    17px
+    0
+    0;
+
+  color:
+    rgba(255, 255, 255, 0.7);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size:
+    clamp(22px, 3vw, 30px);
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  line-height: 1.5;
+}
+
+.reasons-message h2 span {
+  display: block;
+
+  margin-top: 4px;
+
+  color: #e8a0ba;
+
+  font-size: 1.35em;
+}
+
+.message-heart {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 25px;
+
+  color: #e990b4;
+
+  animation:
+    reasonsHeartBeat 2s ease-in-out infinite;
+}
+
+
+/* =========================================================
+   NEXT BUTTON
+========================================================= */
+
+.reasons-next {
+  position: relative;
+
+  z-index: 5;
+
+  display: flex;
+
+  justify-content: center;
+
+  margin:
+    40px
+    auto
+    0;
+}
+
+.reasons-next button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  padding:
+    14px
+    23px;
+
+  border:
+    1px solid
+    rgba(245, 175, 204, 0.3);
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  color: #efabc5;
+
+  cursor: pointer;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.reasons-next button:hover {
+  background:
+    rgba(231, 103, 157, 0.1);
+
+  border-color:
+    rgba(245, 175, 204, 0.55);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.reasons-footer {
+  position: relative;
+
+  z-index: 5;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  margin:
+    45px
+    auto
+    0;
+
+  color:
+    rgba(255, 255, 255, 0.24);
+
+  font-size: 6px;
+
+  letter-spacing: 3px;
+}
+
+.reasons-footer span {
+  width: 30px;
+
+  height: 1px;
+
+  background:
+    rgba(255, 255, 255, 0.12);
+}
+
+.reasons-footer svg {
+  color: #d87c9f;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+  .reasons-page {
+    padding:
+      25px
+      5%
+      65px;
+  }
+
+  .reasons-grid {
+    grid-template-columns:
+      repeat(2, 1fr);
+
+    gap: 18px;
+  }
+
+  .reason-card {
+    min-height: 285px;
+  }
+
+  .reasons-hero {
+    margin-top: 65px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .reasons-page {
+    padding:
+      20px
+      16px
+      50px;
+  }
+
+  .reasons-header {
+    align-items: flex-start;
+  }
+
+  .reasons-back {
+    padding:
+      9px
+      12px;
+
+    font-size: 6.5px;
+
+    letter-spacing: 1.3px;
+  }
+
+  .reasons-header-label {
+    max-width: 140px;
+
+    justify-content: flex-end;
+
+    font-size: 6px;
+
+    letter-spacing: 1.5px;
+
+    line-height: 1.5;
+
+    text-align: right;
+  }
+
+
+  /* HERO */
+
+  .reasons-hero {
+    margin:
+      55px
+      auto
+      40px;
+  }
+
+  .reasons-eyebrow {
+    font-size: 6.5px;
+
+    letter-spacing: 1.8px;
+  }
+
+  .reasons-hero h1 {
+    font-size: 57px;
+
+    letter-spacing: -4px;
+  }
+
+  .reasons-hero h1 span {
+    margin-top: 14px;
+
+    letter-spacing: -1px;
+  }
+
+  .reasons-center-heart {
+    margin-top: 22px;
+  }
+
+  .reasons-subtitle {
+    width: 90%;
+
+    margin-top: 20px;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+  }
+
+
+  /* GRID */
+
+  .reasons-grid {
+    grid-template-columns: 1fr;
+
+    gap: 16px;
+  }
+
+  .reason-card {
+    min-height: auto;
+
+    padding:
+      27px
+      24px
+      30px;
+  }
+
+  .reason-number {
+    top: 20px;
+    right: 20px;
+
+    font-size: 10px;
+  }
+
+  .reason-icon {
+    width: 43px;
+    height: 43px;
+
+    margin-bottom: 22px;
+
+    font-size: 20px;
+  }
+
+  .reason-content h2 {
+    font-size: 22px;
+  }
+
+  .reason-content p {
+    font-size: 12px;
+
+    line-height: 1.75;
+  }
+
+  .reason-card-heart {
+    right: 20px;
+    bottom: 20px;
+  }
+
+
+  /* MESSAGE */
+
+  .reasons-message {
+    width: 100%;
+
+    margin-top: 60px;
+
+    padding:
+      40px
+      15px;
+  }
+
+  .reasons-message > p {
+    font-size: 6.5px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .reasons-message h2 {
+    font-size: 21px;
+  }
+
+
+  /* BUTTON */
+
+  .reasons-next {
+    margin-top: 30px;
+  }
+
+  .reasons-next button {
+    padding:
+      13px
+      18px;
+
+    font-size: 7px;
+
+    letter-spacing: 1.5px;
+  }
+
+
+  /* FOOTER */
+
+  .reasons-footer {
+    margin-top: 35px;
+
+    font-size: 5px;
+
+    letter-spacing: 1.8px;
+  }
+
+  .reasons-footer span {
+    width: 20px;
+  }
+
+
+  /* HEARTS */
+
+  .reasons-heart {
+    font-size: 9px;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 370px) {
+  .reasons-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .reasons-hero h1 {
+    font-size: 50px;
+  }
+
+  .reasons-subtitle {
+    font-size: 10.5px;
+  }
+
+  .reason-card {
+    padding:
+      24px
+      21px
+      27px;
+  }
+
+  .reason-content h2 {
+    font-size: 20px;
+  }
+
+  .reason-content p {
+    font-size: 11px;
+
+    line-height: 1.7;
+  }
+
+  .reasons-message {
+    padding:
+      35px
+      10px;
+  }
+
+  .reasons-message h2 {
+    font-size: 19px;
+  }
+
+  .reasons-next button {
+    font-size: 6.5px;
+
+    padding:
+      12px
+      14px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .reasons-heart,
+  .reasons-center-heart,
+  .message-heart {
+    animation: none;
+  }
+}

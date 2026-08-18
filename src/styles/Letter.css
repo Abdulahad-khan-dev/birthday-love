@@ -1,0 +1,1103 @@
+/* =========================================================
+   LETTER PAGE
+========================================================= */
+
+.letter-page {
+  position: relative;
+
+  width: 100%;
+  min-height: 100svh;
+
+  padding:
+    30px
+    6%
+    70px;
+
+  overflow-x: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(143, 52, 92, 0.25),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 15% 80%,
+      rgba(215, 82, 133, 0.08),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #180914 0%,
+      #0c060d 55%,
+      #070509 100%
+    );
+
+  color: white;
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   GLOW
+========================================================= */
+
+.letter-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(110px);
+}
+
+.letter-glow-one {
+  width: 330px;
+  height: 330px;
+
+  top: 5%;
+  left: -160px;
+
+  background:
+    rgba(228, 79, 139, 0.12);
+}
+
+.letter-glow-two {
+  width: 320px;
+  height: 320px;
+
+  right: -160px;
+  top: 45%;
+
+  background:
+    rgba(155, 76, 191, 0.1);
+}
+
+.letter-glow-three {
+  width: 280px;
+  height: 280px;
+
+  bottom: -150px;
+  left: 45%;
+
+  background:
+    rgba(230, 90, 145, 0.09);
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.letter-header {
+  position: relative;
+
+  z-index: 10;
+
+  width: min(1200px, 100%);
+
+  margin: auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.letter-back-button {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  padding:
+    10px
+    16px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.15);
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 255, 255, 0.03);
+
+  color: #dca1b9;
+
+  cursor: pointer;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+
+  transition: 0.3s ease;
+}
+
+.letter-back-button:hover {
+  border-color:
+    rgba(239, 157, 189, 0.4);
+
+  background:
+    rgba(239, 157, 189, 0.06);
+}
+
+.letter-header-label {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #dca1b9;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+
+  text-align: right;
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+.letter-hearts {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 1;
+}
+
+.letter-floating-heart {
+  position: absolute;
+
+  color:
+    rgba(230, 103, 151, 0.35);
+
+  font-size: 14px;
+
+  text-shadow:
+    0 0 20px
+    rgba(240, 115, 166, 0.45);
+}
+
+.heart-1 {
+  left: 7%;
+  top: 20%;
+}
+
+.heart-2 {
+  left: 14%;
+  top: 65%;
+}
+
+.heart-3 {
+  left: 22%;
+  top: 35%;
+}
+
+.heart-4 {
+  left: 30%;
+  top: 82%;
+}
+
+.heart-5 {
+  left: 40%;
+  top: 15%;
+}
+
+.heart-6 {
+  left: 49%;
+  top: 70%;
+}
+
+.heart-7 {
+  left: 58%;
+  top: 25%;
+}
+
+.heart-8 {
+  left: 67%;
+  top: 80%;
+}
+
+.heart-9 {
+  left: 76%;
+  top: 35%;
+}
+
+.heart-10 {
+  left: 84%;
+  top: 68%;
+}
+
+.heart-11 {
+  left: 91%;
+  top: 22%;
+}
+
+.heart-12 {
+  left: 96%;
+  top: 55%;
+}
+
+.heart-13 {
+  left: 11%;
+  top: 90%;
+}
+
+.heart-14 {
+  left: 73%;
+  top: 12%;
+}
+
+
+/* =========================================================
+   INTRO
+========================================================= */
+
+.letter-intro {
+  position: relative;
+
+  z-index: 5;
+
+  text-align: center;
+
+  margin:
+    75px
+    auto
+    55px;
+}
+
+.letter-intro > p {
+  margin:
+    0
+    0
+    18px;
+
+  color: #d995b1;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+}
+
+.letter-intro h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(58px, 7vw, 95px);
+
+  font-weight: 400;
+
+  line-height: 0.82;
+
+  letter-spacing: -5px;
+}
+
+.letter-intro h1 span {
+  display: block;
+
+  margin-top: 18px;
+
+  color: #e6a0ba;
+
+  font-size: 0.58em;
+
+  font-style: italic;
+
+  letter-spacing: -2px;
+}
+
+.letter-intro-heart {
+  display: flex;
+
+  justify-content: center;
+
+  margin-top: 28px;
+
+  color: #ed91b5;
+
+  animation:
+    letterHeartBeat 2s ease-in-out infinite;
+}
+
+@keyframes letterHeartBeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+
+/* =========================================================
+   LETTER WRAPPER
+========================================================= */
+
+.letter-wrapper {
+  position: relative;
+
+  z-index: 5;
+
+  width: min(760px, 100%);
+
+  margin: auto;
+
+  perspective: 1200px;
+}
+
+
+/* =========================================================
+   LETTER PAPER
+========================================================= */
+
+.letter-paper {
+  position: relative;
+
+  width: 100%;
+
+  padding: 8px;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(244, 192, 210, 0.32),
+      rgba(255, 255, 255, 0.08)
+    );
+
+  border-radius: 4px;
+
+  box-shadow:
+    0 35px 100px
+    rgba(0, 0, 0, 0.55),
+
+    0 0 70px
+    rgba(223, 92, 143, 0.1);
+
+  box-sizing: border-box;
+}
+
+.paper-glow {
+  position: absolute;
+
+  inset: -40px;
+
+  z-index: -1;
+
+  border-radius: 20px;
+
+  background:
+    rgba(222, 79, 139, 0.1);
+
+  filter: blur(50px);
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   INNER PAPER
+========================================================= */
+
+.letter-content {
+  position: relative;
+
+  padding:
+    65px
+    75px
+    60px;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 220, 231, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(
+      145deg,
+      #21121a,
+      #160b12
+    );
+
+  border:
+    1px solid
+    rgba(255, 212, 226, 0.16);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAPER CORNERS
+========================================================= */
+
+.paper-corner {
+  position: absolute;
+
+  width: 35px;
+  height: 35px;
+
+  z-index: 4;
+
+  pointer-events: none;
+}
+
+.corner-top-left {
+  top: 23px;
+  left: 23px;
+
+  border-top:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+
+  border-left:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+}
+
+.corner-top-right {
+  top: 23px;
+  right: 23px;
+
+  border-top:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+
+  border-right:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+}
+
+.corner-bottom-left {
+  bottom: 23px;
+  left: 23px;
+
+  border-bottom:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+
+  border-left:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+}
+
+.corner-bottom-right {
+  bottom: 23px;
+  right: 23px;
+
+  border-bottom:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+
+  border-right:
+    1px solid
+    rgba(239, 166, 194, 0.4);
+}
+
+
+/* =========================================================
+   SMALL HEART
+========================================================= */
+
+.letter-small-heart {
+  display: flex;
+
+  justify-content: center;
+
+  margin-bottom: 28px;
+
+  color: #e78dab;
+
+  animation:
+    softPulse 3s ease-in-out infinite;
+}
+
+@keyframes softPulse {
+  0%,
+  100% {
+    opacity: 0.7;
+
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+
+    transform: scale(1.08);
+  }
+}
+
+
+/* =========================================================
+   GREETING
+========================================================= */
+
+.letter-greeting {
+  margin:
+    0
+    0
+    28px;
+
+  color: #e8a6bc;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 27px;
+
+  font-style: italic;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+.letter-body {
+  color:
+    rgba(255, 255, 255, 0.66);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 15px;
+
+  line-height: 2;
+
+  letter-spacing: 0.1px;
+}
+
+.letter-body p {
+  margin:
+    0
+    0
+    20px;
+}
+
+.letter-body p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.letter-divider {
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  height: 35px;
+
+  margin:
+    35px
+    auto
+    25px;
+
+  color: #df84a8;
+}
+
+.letter-divider::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(222, 127, 164, 0.35),
+      transparent
+    );
+}
+
+.letter-divider svg {
+  position: relative;
+
+  padding:
+    0
+    10px;
+
+  background: #180d14;
+}
+
+
+/* =========================================================
+   ENDING
+========================================================= */
+
+.letter-ending {
+  margin: 0;
+
+  color: #e6a2ba;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 19px;
+
+  line-height: 1.7;
+
+  font-style: italic;
+
+  text-align: center;
+}
+
+
+/* =========================================================
+   SIGNATURE
+========================================================= */
+
+.letter-signature {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: flex-end;
+
+  gap: 5px;
+
+  margin-top: 38px;
+
+  color:
+    rgba(255, 255, 255, 0.42);
+
+  font-family: Georgia, serif;
+
+  font-size: 12px;
+
+  font-style: italic;
+}
+
+.letter-signature strong {
+  color: #e8a1ba;
+
+  font-family:
+    "Brush Script MT",
+    "Segoe Script",
+    cursive;
+
+  font-size: 25px;
+
+  font-weight: 400;
+}
+
+.letter-signature svg {
+  margin-top: 4px;
+
+  color: #df7fa5;
+}
+
+
+/* =========================================================
+   NEXT BUTTON
+========================================================= */
+
+.letter-next {
+  position: relative;
+
+  z-index: 10;
+
+  display: flex;
+
+  justify-content: center;
+
+  margin:
+    35px
+    auto
+    0;
+}
+
+.letter-next button {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  padding:
+    14px
+    22px;
+
+  border:
+    1px solid
+    rgba(245, 175, 204, 0.3);
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  color: #efabc5;
+
+  cursor: pointer;
+
+  font-size: 8px;
+
+  letter-spacing: 2px;
+
+  transition: 0.3s ease;
+}
+
+.letter-next button:hover {
+  background:
+    rgba(231, 103, 157, 0.1);
+
+  border-color:
+    rgba(245, 175, 204, 0.55);
+}
+
+
+/* =========================================================
+   BOTTOM
+========================================================= */
+
+.letter-bottom {
+  position: relative;
+
+  z-index: 5;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  margin:
+    45px
+    auto
+    0;
+
+  color:
+    rgba(255, 255, 255, 0.25);
+
+  font-size: 6px;
+
+  letter-spacing: 3px;
+}
+
+.letter-bottom span {
+  width: 30px;
+
+  height: 1px;
+
+  background:
+    rgba(255, 255, 255, 0.12);
+}
+
+.letter-bottom svg {
+  color: #d87c9f;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 800px) {
+  .letter-page {
+    padding:
+      25px
+      5%
+      60px;
+  }
+
+  .letter-intro {
+    margin-top: 65px;
+  }
+
+  .letter-content {
+    padding:
+      55px
+      55px
+      50px;
+  }
+
+  .letter-body {
+    font-size: 14px;
+
+    line-height: 1.9;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+  .letter-page {
+    min-height: 100svh;
+
+    padding:
+      20px
+      16px
+      50px;
+  }
+
+  .letter-header {
+    align-items: flex-start;
+  }
+
+  .letter-back-button {
+    padding:
+      9px
+      12px;
+
+    font-size: 6.5px;
+
+    letter-spacing: 1.3px;
+  }
+
+  .letter-header-label {
+    max-width: 140px;
+
+    justify-content: flex-end;
+
+    font-size: 6px;
+
+    letter-spacing: 1.5px;
+
+    line-height: 1.5;
+
+    text-align: right;
+  }
+
+  .letter-intro {
+    margin:
+      55px
+      auto
+      38px;
+  }
+
+  .letter-intro > p {
+    font-size: 6.5px;
+
+    letter-spacing: 1.7px;
+
+    line-height: 1.6;
+  }
+
+  .letter-intro h1 {
+    font-size: 58px;
+
+    letter-spacing: -4px;
+  }
+
+  .letter-intro h1 span {
+    margin-top: 14px;
+  }
+
+  .letter-intro-heart {
+    margin-top: 22px;
+  }
+
+  .letter-wrapper {
+    width: 100%;
+  }
+
+  .letter-paper {
+    padding: 5px;
+  }
+
+  .letter-content {
+    padding:
+      45px
+      25px
+      42px;
+  }
+
+  .paper-corner {
+    width: 25px;
+    height: 25px;
+  }
+
+  .corner-top-left {
+    top: 16px;
+    left: 16px;
+  }
+
+  .corner-top-right {
+    top: 16px;
+    right: 16px;
+  }
+
+  .corner-bottom-left {
+    bottom: 16px;
+    left: 16px;
+  }
+
+  .corner-bottom-right {
+    bottom: 16px;
+    right: 16px;
+  }
+
+  .letter-small-heart {
+    margin-bottom: 22px;
+  }
+
+  .letter-greeting {
+    margin-bottom: 23px;
+
+    font-size: 23px;
+  }
+
+  .letter-body {
+    font-size: 13px;
+
+    line-height: 1.9;
+  }
+
+  .letter-body p {
+    margin-bottom: 17px;
+  }
+
+  .letter-divider {
+    margin:
+      27px
+      auto
+      22px;
+  }
+
+  .letter-ending {
+    font-size: 17px;
+
+    line-height: 1.6;
+  }
+
+  .letter-signature {
+    margin-top: 30px;
+  }
+
+  .letter-signature strong {
+    font-size: 23px;
+  }
+
+  .letter-next {
+    margin-top: 28px;
+  }
+
+  .letter-next button {
+    padding:
+      13px
+      18px;
+
+    font-size: 7px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .letter-bottom {
+    margin-top: 35px;
+
+    font-size: 5px;
+
+    letter-spacing: 1.8px;
+  }
+
+  .letter-bottom span {
+    width: 20px;
+  }
+
+  .letter-floating-heart {
+    font-size: 10px;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 370px) {
+  .letter-page {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .letter-intro h1 {
+    font-size: 51px;
+  }
+
+  .letter-content {
+    padding:
+      40px
+      20px
+      38px;
+  }
+
+  .letter-greeting {
+    font-size: 21px;
+  }
+
+  .letter-body {
+    font-size: 12px;
+
+    line-height: 1.85;
+  }
+
+  .letter-ending {
+    font-size: 15px;
+  }
+
+  .letter-next button {
+    font-size: 6.5px;
+
+    padding:
+      12px
+      14px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .letter-floating-heart,
+  .letter-intro-heart,
+  .letter-small-heart {
+    animation: none;
+  }
+}

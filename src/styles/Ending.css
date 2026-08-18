@@ -1,0 +1,795 @@
+/* =====================================================
+   ENDING PAGE
+===================================================== */
+
+.ending-page {
+  position: relative;
+
+  width: 100%;
+  min-height: 100svh;
+
+  box-sizing: border-box;
+
+  overflow: hidden;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 70px 6% 55px;
+
+  color: #fff;
+
+  background:
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(177, 66, 111, 0.2),
+      transparent 31%
+    ),
+    radial-gradient(
+      circle at 15% 80%,
+      rgba(194, 77, 133, 0.09),
+      transparent 28%
+    ),
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(146, 75, 160, 0.08),
+      transparent 28%
+    ),
+    #0a050a;
+}
+
+
+/* =====================================================
+   BACKGROUND GLOWS
+===================================================== */
+
+.ending-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(100px);
+}
+
+.ending-glow-one {
+  width: 400px;
+  height: 400px;
+
+  left: 50%;
+  top: 40%;
+
+  transform: translate(-50%, -50%);
+
+  background: rgba(226, 93, 145, 0.1);
+}
+
+.ending-glow-two {
+  width: 300px;
+  height: 300px;
+
+  left: -150px;
+  top: 20%;
+
+  background: rgba(194, 77, 137, 0.08);
+}
+
+.ending-glow-three {
+  width: 300px;
+  height: 300px;
+
+  right: -150px;
+  bottom: 10%;
+
+  background: rgba(142, 72, 157, 0.08);
+}
+
+
+/* =====================================================
+   STARS
+===================================================== */
+
+.ending-stars {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 1;
+}
+
+.ending-star {
+  position: absolute;
+
+  color: rgba(239, 168, 194, 0.4);
+
+  font-size: 9px;
+
+  animation:
+    endingTwinkle 3s ease-in-out infinite;
+}
+
+@keyframes endingTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 0.9;
+
+    transform: scale(1.3);
+  }
+}
+
+
+/* =====================================================
+   FLOATING HEARTS
+===================================================== */
+
+.ending-hearts {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+.ending-floating-heart {
+  position: absolute;
+
+  bottom: -50px;
+
+  color: rgba(220, 105, 148, 0.3);
+
+  filter:
+    drop-shadow(
+      0 0 8px
+      rgba(220, 105, 148, 0.2)
+    );
+}
+
+
+/* =====================================================
+   LABEL
+===================================================== */
+
+.ending-label {
+  position: relative;
+
+  z-index: 10;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #dc9ab2;
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+
+  text-align: center;
+}
+
+
+/* =====================================================
+   MAIN CONTENT
+===================================================== */
+
+.ending-content {
+  position: relative;
+
+  z-index: 10;
+
+  width: min(750px, 100%);
+
+  margin-top: 18px;
+
+  text-align: center;
+}
+
+
+/* =====================================================
+   HEART ICON
+===================================================== */
+
+.ending-heart-icon {
+  width: 62px;
+  height: 62px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  color: #ed9eb9;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(228, 125, 161, 0.17),
+      rgba(228, 125, 161, 0.03)
+    );
+
+  border:
+    1px solid
+    rgba(231, 143, 174, 0.22);
+
+  box-shadow:
+    0 0 45px
+    rgba(222, 99, 145, 0.14);
+}
+
+
+/* =====================================================
+   SMALL TEXT
+===================================================== */
+
+.ending-small-text {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-size: 8px;
+
+  letter-spacing: 3px;
+}
+
+
+/* =====================================================
+   HEADING
+===================================================== */
+
+.ending-content h1 {
+  margin: 20px 0 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: clamp(64px, 9vw, 112px);
+
+  font-weight: 400;
+
+  line-height: 0.82;
+
+  letter-spacing: -6px;
+}
+
+.ending-content h1 span {
+  display: block;
+
+  margin-top: 15px;
+
+  color: #e29bb7;
+
+  font-size: 0.57em;
+
+  font-style: italic;
+
+  letter-spacing: -2px;
+}
+
+
+/* =====================================================
+   NAME
+===================================================== */
+
+.ending-name {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 16px;
+
+  margin-top: 24px;
+}
+
+.ending-name span {
+  width: 55px;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      to right,
+      transparent,
+      rgba(228, 145, 174, 0.45)
+    );
+}
+
+.ending-name span:last-child {
+  background:
+    linear-gradient(
+      to left,
+      transparent,
+      rgba(228, 145, 174, 0.45)
+    );
+}
+
+.ending-name h2 {
+  margin: 0;
+
+  color: #e5a0b9;
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 17px;
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  letter-spacing: 0.5px;
+}
+
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.ending-letter {
+  margin: 35px auto 0;
+
+  width: min(570px, 92%);
+
+  padding:
+    28px 20px;
+
+  border-top:
+    1px solid
+    rgba(232, 154, 181, 0.13);
+
+  border-bottom:
+    1px solid
+    rgba(232, 154, 181, 0.13);
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.018),
+      transparent
+    );
+}
+
+.ending-letter p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.42);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 12px;
+
+  line-height: 1.9;
+
+  font-style: italic;
+}
+
+.ending-letter p + p {
+  margin-top: 17px;
+}
+
+.ending-letter .ending-highlight {
+  color: #dda0b9;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   DIVIDER
+===================================================== */
+
+.ending-divider {
+  height: 1px;
+
+  margin: 26px auto 0;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background:
+    linear-gradient(
+      to right,
+      transparent,
+      rgba(225, 144, 174, 0.35),
+      transparent
+    );
+
+  color: #e49ab6;
+}
+
+
+/* =====================================================
+   FINAL TEXT
+===================================================== */
+
+.final-love-text {
+  margin: 23px 0 0;
+
+  color: rgba(255, 255, 255, 0.42);
+
+  font-family:
+    Georgia,
+    serif;
+
+  font-size: 12px;
+
+  line-height: 1.8;
+
+  font-style: italic;
+}
+
+.final-love-text span,
+.final-love-text strong {
+  display: block;
+}
+
+.final-love-text span {
+  color: #db9ab4;
+}
+
+.final-love-text strong {
+  margin-top: 3px;
+
+  color: #e9a5bd;
+
+  font-size: 15px;
+
+  font-weight: 400;
+}
+
+
+/* =====================================================
+   FINAL HEART
+===================================================== */
+
+.big-final-heart {
+  margin: 17px auto 0;
+
+  color: #e790ad;
+
+  filter:
+    drop-shadow(
+      0 0 20px
+      rgba(231, 120, 158, 0.35)
+    );
+}
+
+
+/* =====================================================
+   RESTART
+===================================================== */
+
+.ending-restart {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  margin: 22px auto 0;
+
+  padding: 12px 20px;
+
+  border-radius: 100px;
+
+  border:
+    1px solid
+    rgba(231, 147, 177, 0.28);
+
+  background:
+    rgba(255, 255, 255, 0.025);
+
+  color: #dc9ab3;
+
+  cursor: pointer;
+
+  font-size: 7px;
+
+  letter-spacing: 2px;
+
+  backdrop-filter: blur(10px);
+
+  transition: 0.3s ease;
+}
+
+.ending-restart:hover {
+  background:
+    rgba(226, 111, 155, 0.08);
+
+  border-color:
+    rgba(231, 147, 177, 0.5);
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.ending-footer {
+  position: absolute;
+
+  z-index: 10;
+
+  bottom: 24px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  color: rgba(255, 255, 255, 0.18);
+
+  font-size: 6px;
+
+  letter-spacing: 3px;
+}
+
+.ending-footer span {
+  width: 38px;
+  height: 1px;
+
+  background:
+    rgba(255, 255, 255, 0.09);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 800px) {
+
+  .ending-page {
+    padding:
+      60px 5%
+      60px;
+  }
+
+  .ending-content h1 {
+    font-size:
+      clamp(60px, 13vw, 95px);
+  }
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .ending-page {
+    min-height: 100svh;
+
+    padding:
+      45px 16px
+      60px;
+
+    justify-content: flex-start;
+  }
+
+
+  .ending-label {
+    font-size: 6px;
+
+    letter-spacing: 2px;
+  }
+
+
+  .ending-content {
+    margin-top: 28px;
+  }
+
+
+  .ending-heart-icon {
+    width: 55px;
+    height: 55px;
+
+    margin-bottom: 16px;
+  }
+
+
+  .ending-small-text {
+    font-size: 6px;
+
+    letter-spacing: 2px;
+  }
+
+
+  .ending-content h1 {
+    margin-top: 17px;
+
+    font-size: 56px;
+
+    letter-spacing: -4px;
+  }
+
+  .ending-content h1 span {
+    margin-top: 12px;
+
+    letter-spacing: -1px;
+  }
+
+
+  .ending-name {
+    gap: 10px;
+
+    margin-top: 20px;
+  }
+
+  .ending-name span {
+    width: 30px;
+  }
+
+  .ending-name h2 {
+    font-size: 14px;
+  }
+
+
+  .ending-letter {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    margin-top: 28px;
+
+    padding:
+      22px 12px;
+  }
+
+  .ending-letter p {
+    font-size: 10px;
+
+    line-height: 1.8;
+  }
+
+  .ending-letter .ending-highlight {
+    font-size: 14px;
+  }
+
+
+  .ending-divider {
+    margin-top: 22px;
+  }
+
+
+  .final-love-text {
+    margin-top: 20px;
+
+    font-size: 10px;
+  }
+
+  .final-love-text strong {
+    font-size: 13px;
+  }
+
+
+  .big-final-heart {
+    margin-top: 13px;
+  }
+
+
+  .ending-restart {
+    margin-top: 18px;
+
+    padding:
+      11px 17px;
+
+    font-size: 6px;
+
+    letter-spacing: 1.5px;
+  }
+
+
+  .ending-footer {
+    bottom: 17px;
+
+    font-size: 5px;
+
+    letter-spacing: 2px;
+  }
+
+  .ending-footer span {
+    width: 20px;
+  }
+
+
+  .ending-floating-heart {
+    opacity: 0.2;
+  }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+===================================================== */
+
+@media (max-width: 370px) {
+
+  .ending-page {
+    padding:
+      35px 13px
+      55px;
+  }
+
+  .ending-content h1 {
+    font-size: 48px;
+  }
+
+  .ending-letter {
+    margin-top: 24px;
+  }
+
+  .ending-letter p {
+    font-size: 9px;
+  }
+
+  .ending-letter .ending-highlight {
+    font-size: 12px;
+  }
+
+  .ending-footer {
+    font-size: 4px;
+  }
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ending-star,
+  .ending-floating-heart {
+    animation: none;
+  }
+
+}

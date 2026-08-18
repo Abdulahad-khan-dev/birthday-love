@@ -1,0 +1,1287 @@
+/* =========================================================
+   BIRTHDAY HOME
+========================================================= */
+
+.birthday-home {
+  position: relative;
+
+  width: 100%;
+  min-height: 100svh;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 50% 38%,
+      rgba(130, 48, 88, 0.34),
+      transparent 34%
+    ),
+    radial-gradient(
+      circle at 10% 70%,
+      rgba(218, 82, 135, 0.12),
+      transparent 30%
+    ),
+    linear-gradient(
+      145deg,
+      #170914 0%,
+      #0b060c 55%,
+      #070509 100%
+    );
+
+  color: #fff;
+}
+
+
+/* =========================================================
+   GLOW
+========================================================= */
+
+.glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(100px);
+
+  z-index: 0;
+}
+
+.glow-one {
+  width: 380px;
+  height: 380px;
+
+  top: -170px;
+  left: -170px;
+
+  background: rgba(230, 76, 135, 0.13);
+}
+
+.glow-two {
+  width: 350px;
+  height: 350px;
+
+  right: -150px;
+  bottom: -150px;
+
+  background: rgba(153, 75, 192, 0.12);
+}
+
+.glow-three {
+  width: 250px;
+  height: 250px;
+
+  top: 40%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  background: rgba(255, 160, 190, 0.05);
+}
+
+
+/* =========================================================
+   STARS
+========================================================= */
+
+.stars {
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  z-index: 1;
+}
+
+.star {
+  position: absolute;
+
+  width: 2px;
+  height: 2px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.8);
+
+  box-shadow:
+    0 0 8px rgba(255, 255, 255, 0.7);
+
+  animation:
+    twinkle 3s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+
+/* =========================================================
+   BALLOONS
+========================================================= */
+
+.balloons {
+  position: absolute;
+
+  inset: 0;
+
+  overflow: hidden;
+
+  pointer-events: none;
+
+  z-index: 2;
+}
+
+.balloon {
+  position: absolute;
+
+  bottom: -100px;
+
+  width: 42px;
+  height: 55px;
+
+  border-radius:
+    50% 50% 47% 47%;
+
+  opacity: 0.65;
+}
+
+.balloon:nth-child(1) {
+  left: 3%;
+}
+
+.balloon:nth-child(2) {
+  left: 12%;
+}
+
+.balloon:nth-child(3) {
+  left: 22%;
+}
+
+.balloon:nth-child(4) {
+  left: 32%;
+}
+
+.balloon:nth-child(5) {
+  left: 42%;
+}
+
+.balloon:nth-child(6) {
+  left: 52%;
+}
+
+.balloon:nth-child(7) {
+  left: 62%;
+}
+
+.balloon:nth-child(8) {
+  left: 72%;
+}
+
+.balloon:nth-child(9) {
+  left: 82%;
+}
+
+.balloon:nth-child(10) {
+  left: 90%;
+}
+
+.balloon:nth-child(11) {
+  left: 95%;
+}
+
+.balloon:nth-child(12) {
+  left: 98%;
+}
+
+
+/* Balloon colors */
+
+.balloon-1 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #ffd6e5,
+      #ed609a 60%,
+      #8b2c58
+    );
+}
+
+.balloon-2 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #ffeaf3,
+      #ce78a2 60%,
+      #72334f
+    );
+}
+
+.balloon-3 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #eadcff,
+      #9e67cc 60%,
+      #553172
+    );
+}
+
+.balloon-4 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #fff0ca,
+      #d3a44e 60%,
+      #704d1d
+    );
+}
+
+.balloon-5 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #ddf8ff,
+      #62aabd 60%,
+      #315d6a
+    );
+}
+
+.balloon-6 {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #ffd8eb,
+      #d45f9c 60%,
+      #742950
+    );
+}
+
+
+/* Balloon string */
+
+.balloon-string {
+  position: absolute;
+
+  top: 54px;
+  left: 50%;
+
+  width: 1px;
+  height: 80px;
+
+  background:
+    rgba(255, 255, 255, 0.16);
+}
+
+
+/* =========================================================
+   TOP LABEL
+========================================================= */
+
+.top-label {
+  position: absolute;
+
+  top: 28px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  width: 100%;
+
+  padding: 0 20px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 9px;
+
+  color: #dba2ba;
+
+  font-size: 9px;
+
+  letter-spacing: 3px;
+
+  text-align: center;
+
+  white-space: nowrap;
+
+  box-sizing: border-box;
+
+  z-index: 20;
+}
+
+.top-label svg {
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+  position: relative;
+
+  z-index: 10;
+
+  width: min(1200px, 92%);
+
+  min-height: 100svh;
+
+  margin: auto;
+
+  padding:
+    90px
+    0
+    100px;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(220px, 1fr)
+    minmax(300px, 400px)
+    minmax(220px, 1fr);
+
+  align-items: center;
+
+  gap: clamp(25px, 4vw, 70px);
+
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   HERO TEXT
+========================================================= */
+
+.hero-text {
+  min-width: 0;
+
+  text-align: right;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+
+  color: #d995b2;
+
+  font-size: 9px;
+
+  letter-spacing: 3px;
+
+  line-height: 1.5;
+}
+
+.hero-text h1 {
+  margin: 0;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(60px, 6.5vw, 100px);
+
+  font-weight: 400;
+
+  line-height: 0.8;
+
+  letter-spacing: -5px;
+}
+
+.hero-text h1 span {
+  display: block;
+
+  margin-top: 17px;
+
+  color: #e9a0bb;
+
+  font-size: 0.58em;
+
+  font-style: italic;
+
+  letter-spacing: -2px;
+}
+
+
+/* =========================================================
+   LOVE LINE
+========================================================= */
+
+.love-line {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: flex-end;
+
+  gap: 9px;
+
+  margin-top: 30px;
+
+  color: #f0adc6;
+}
+
+.love-line svg {
+  flex-shrink: 0;
+}
+
+.love-line span {
+  font-family: Georgia, serif;
+
+  font-size: 20px;
+
+  font-style: italic;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.description {
+  width: min(310px, 100%);
+
+  margin:
+    18px
+    0
+    0
+    auto;
+
+  color:
+    rgba(255, 255, 255, 0.5);
+
+  font-family: Georgia, serif;
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* =========================================================
+   COUPLE IMAGE
+========================================================= */
+
+.couple-container {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.image-glow {
+  position: absolute;
+
+  width: 85%;
+
+  aspect-ratio: 1;
+
+  border-radius: 50%;
+
+  background:
+    rgba(232, 101, 154, 0.18);
+
+  filter: blur(80px);
+
+  animation:
+    glowPulse 4s ease-in-out infinite;
+}
+
+@keyframes glowPulse {
+  0%,
+  100% {
+    transform: scale(0.92);
+
+    opacity: 0.55;
+  }
+
+  50% {
+    transform: scale(1.08);
+
+    opacity: 0.9;
+  }
+}
+
+
+/* =========================================================
+   IMAGE FRAME
+========================================================= */
+
+.image-frame {
+  position: relative;
+
+  width: min(390px, 100%);
+
+  aspect-ratio: 0.78;
+
+  overflow: hidden;
+
+  border-radius:
+    50% 50% 45% 45% /
+    38% 38% 50% 50%;
+
+  border:
+    1px solid
+    rgba(255, 205, 224, 0.4);
+
+  background: #120a10;
+
+  box-shadow:
+    0 0 0 8px
+      rgba(255, 255, 255, 0.015),
+
+    0 25px 80px
+      rgba(0, 0, 0, 0.65),
+
+    0 0 45px
+      rgba(225, 85, 145, 0.12);
+
+  z-index: 3;
+
+  transform-origin: center;
+
+  animation:
+    coupleFloat 5s ease-in-out infinite,
+    coupleGlow 4s ease-in-out infinite;
+}
+
+
+/* Image floating */
+
+@keyframes coupleFloat {
+  0%,
+  100% {
+    transform:
+      translateY(0)
+      scale(1);
+  }
+
+  50% {
+    transform:
+      translateY(-8px)
+      scale(1.015);
+  }
+}
+
+
+/* Image glow */
+
+@keyframes coupleGlow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 8px
+        rgba(255, 255, 255, 0.015),
+
+      0 25px 80px
+        rgba(0, 0, 0, 0.65),
+
+      0 0 45px
+        rgba(225, 85, 145, 0.12);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 8px
+        rgba(255, 255, 255, 0.02),
+
+      0 25px 80px
+        rgba(0, 0, 0, 0.65),
+
+      0 0 75px
+        rgba(225, 85, 145, 0.30);
+  }
+}
+
+
+/* Image */
+
+.image-frame img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center;
+
+  transition:
+    transform 1.2s ease,
+    filter 1.2s ease;
+}
+
+.image-frame:hover img {
+  transform: scale(1.06);
+
+  filter:
+    brightness(1.04)
+    saturate(1.08);
+}
+
+
+/* =========================================================
+   IMAGE SHIMMER
+========================================================= */
+
+.image-frame::before {
+  content: "";
+
+  position: absolute;
+
+  top: -100%;
+  left: -80%;
+
+  width: 45%;
+  height: 300%;
+
+  z-index: 5;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.17),
+      transparent
+    );
+
+  transform: rotate(20deg);
+
+  animation:
+    imageShimmer 6s ease-in-out infinite;
+}
+
+@keyframes imageShimmer {
+  0% {
+    left: -80%;
+  }
+
+  35% {
+    left: 130%;
+  }
+
+  100% {
+    left: 130%;
+  }
+}
+
+.image-frame::after {
+  content: "";
+
+  position: absolute;
+
+  inset: 0;
+
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.08),
+      transparent 35%,
+      rgba(0, 0, 0, 0.2)
+    );
+}
+
+
+/* =========================================================
+   FLOATING HEARTS
+========================================================= */
+
+.floating-heart {
+  position: absolute;
+
+  z-index: 8;
+
+  color: #ef91b6;
+
+  font-size: 20px;
+
+  text-shadow:
+    0 0 20px
+    rgba(255, 115, 166, 0.6);
+
+  pointer-events: none;
+}
+
+.heart-1 {
+  top: 7%;
+  right: 3%;
+}
+
+.heart-2 {
+  left: 3%;
+  bottom: 10%;
+
+  font-size: 15px;
+}
+
+
+/* =========================================================
+   RIGHT MESSAGE
+========================================================= */
+
+.hero-message {
+  width: min(290px, 100%);
+
+  color:
+    rgba(255, 255, 255, 0.58);
+
+  font-family: Georgia, serif;
+
+  font-size: 15px;
+
+  line-height: 1.8;
+
+  font-style: italic;
+}
+
+.quote-mark {
+  display: block;
+
+  height: 32px;
+
+  color: #d978a2;
+
+  font-size: 60px;
+
+  line-height: 0.5;
+}
+
+.quote-bottom {
+  display: block;
+
+  color: #d978a2;
+
+  font-size: 50px;
+
+  line-height: 0.5;
+
+  text-align: right;
+}
+
+
+/* =========================================================
+   BEGIN BUTTON
+========================================================= */
+
+.begin-button {
+  position: absolute;
+
+  left: 50%;
+  bottom: 30px;
+
+  transform: translateX(-50%);
+
+  z-index: 30;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 9px;
+
+  padding: 13px 23px;
+
+  border:
+    1px solid
+    rgba(245, 175, 204, 0.3);
+
+  border-radius: 100px;
+
+  background:
+    rgba(255, 255, 255, 0.04);
+
+  backdrop-filter: blur(15px);
+
+  color: #efabc5;
+
+  cursor: pointer;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  white-space: nowrap;
+
+  transition: 0.3s ease;
+}
+
+.begin-button:hover {
+  background:
+    rgba(237, 103, 157, 0.12);
+
+  border-color:
+    rgba(255, 188, 214, 0.6);
+
+  box-shadow:
+    0 0 30px
+    rgba(230, 89, 146, 0.2);
+}
+
+
+/* =========================================================
+   BOTTOM
+========================================================= */
+
+.bottom-decoration {
+  position: absolute;
+
+  left: 50%;
+  bottom: 8px;
+
+  transform: translateX(-50%);
+
+  z-index: 20;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  color:
+    rgba(255, 255, 255, 0.2);
+
+  font-size: 6px;
+
+  letter-spacing: 3px;
+}
+
+.bottom-decoration span {
+  width: 25px;
+  height: 1px;
+
+  background:
+    rgba(255, 255, 255, 0.13);
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 950px) {
+  .birthday-home {
+    min-height: 100svh;
+
+    height: auto;
+
+    overflow-y: auto;
+  }
+
+  .hero {
+    width: min(720px, 90%);
+
+    min-height: auto;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+
+    padding:
+      110px
+      0
+      110px;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .love-line {
+    justify-content: center;
+  }
+
+  .description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .couple-container {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .image-frame {
+    width: min(300px, 38vw);
+  }
+
+  .hero-message {
+    grid-column: 1 / -1;
+
+    width: min(500px, 90%);
+
+    margin: auto;
+
+    text-align: center;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+  .birthday-home {
+    min-height: 100svh;
+
+    height: auto;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+
+    display: block;
+
+    padding-bottom: 35px;
+  }
+
+  .top-label {
+    position: relative;
+
+    top: auto;
+    left: auto;
+
+    transform: none;
+
+    width: 100%;
+
+    padding:
+      22px
+      15px
+      0;
+
+    font-size: 7px;
+
+    letter-spacing: 1.8px;
+
+    white-space: normal;
+
+    line-height: 1.5;
+
+    box-sizing: border-box;
+  }
+
+  .hero {
+    width: 100%;
+
+    min-height: auto;
+
+    margin: 0;
+
+    padding:
+      32px
+      20px
+      20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    gap: 22px;
+
+    box-sizing: border-box;
+  }
+
+  .couple-container {
+    order: 1;
+
+    width: 100%;
+  }
+
+  .image-frame {
+    width: min(250px, 65vw);
+
+    aspect-ratio: 0.78;
+
+    animation:
+      coupleFloatMobile 5s ease-in-out infinite,
+      coupleGlow 4s ease-in-out infinite;
+  }
+
+  @keyframes coupleFloatMobile {
+    0%,
+    100% {
+      transform:
+        translateY(0)
+        scale(1);
+    }
+
+    50% {
+      transform:
+        translateY(-5px)
+        scale(1.01);
+    }
+  }
+
+  .hero-text {
+    order: 2;
+
+    width: 100%;
+
+    text-align: center;
+  }
+
+  .eyebrow {
+    margin-bottom: 13px;
+
+    font-size: 7px;
+
+    letter-spacing: 2px;
+  }
+
+  .hero-text h1 {
+    font-size:
+      clamp(52px, 17vw, 76px);
+
+    line-height: 0.82;
+
+    letter-spacing: -4px;
+  }
+
+  .hero-text h1 span {
+    margin-top: 14px;
+
+    font-size: 0.58em;
+
+    letter-spacing: -1px;
+  }
+
+  .love-line {
+    margin-top: 18px;
+
+    justify-content: center;
+
+    gap: 8px;
+  }
+
+  .love-line span {
+    font-size: 18px;
+  }
+
+  .description {
+    width: min(310px, 90%);
+
+    margin:
+      14px
+      auto
+      0;
+
+    font-size: 12px;
+
+    line-height: 1.65;
+  }
+
+  .hero-message {
+    order: 3;
+
+    width: min(350px, 92%);
+
+    margin: 0 auto;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+  }
+
+  .quote-mark {
+    height: 25px;
+
+    font-size: 45px;
+  }
+
+  .quote-bottom {
+    font-size: 40px;
+  }
+
+  .begin-button {
+    position: relative;
+
+    left: auto;
+    bottom: auto;
+
+    transform: none;
+
+    margin:
+      10px
+      auto
+      0;
+
+    width: max-content;
+
+    padding: 13px 20px;
+
+    font-size: 8px;
+  }
+
+  .bottom-decoration {
+    display: none;
+  }
+
+  .balloon {
+    width: 28px;
+    height: 38px;
+  }
+
+  .balloon-string {
+    top: 37px;
+
+    height: 55px;
+  }
+
+  .floating-heart {
+    font-size: 16px;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width: 450px) {
+  .top-label {
+    padding-top: 19px;
+
+    font-size: 6.5px;
+
+    letter-spacing: 1.4px;
+  }
+
+  .hero {
+    padding-top: 27px;
+
+    gap: 19px;
+  }
+
+  .image-frame {
+    width: 205px;
+  }
+
+  .hero-text h1 {
+    font-size: 53px;
+
+    letter-spacing: -3px;
+  }
+
+  .love-line {
+    margin-top: 15px;
+  }
+
+  .love-line span {
+    font-size: 17px;
+  }
+
+  .description {
+    display: none;
+  }
+
+  .hero-message {
+    font-size: 11.5px;
+  }
+
+  .begin-button {
+    margin-top: 5px;
+
+    padding: 12px 17px;
+
+    font-size: 7px;
+  }
+
+  .balloon {
+    width: 24px;
+    height: 33px;
+  }
+
+  .balloon-string {
+    top: 32px;
+
+    height: 45px;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONE
+========================================================= */
+
+@media (max-width: 350px) {
+  .top-label {
+    font-size: 6px;
+
+    letter-spacing: 1px;
+  }
+
+  .hero {
+    padding-left: 15px;
+    padding-right: 15px;
+
+    gap: 17px;
+  }
+
+  .image-frame {
+    width: 180px;
+  }
+
+  .hero-text h1 {
+    font-size: 47px;
+  }
+
+  .love-line span {
+    font-size: 15px;
+  }
+
+  .hero-message {
+    font-size: 11px;
+  }
+
+  .begin-button {
+    padding: 11px 15px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .star,
+  .image-frame,
+  .image-glow,
+  .image-frame::before {
+    animation: none;
+  }
+
+  .image-frame img {
+    transition: none;
+  }
+}
